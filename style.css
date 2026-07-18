@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+  /* primary colors */
+  --color-blue-100: hsl(225, 100%, 94%);
+  --color-blue-700: hsl(245, 75%, 52%);
+
+  /* neutral colors */
+  --color-blue-50: hsl(225, 100%, 98%);
+  --color-gray-600: hsl(224, 23%, 55%);
+  --color-blue-950: hsl(223, 47%, 23%);
+
+  /* other colors */
+  --color-white: hsl(0, 0%, 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: var(--color-blue-100);
+  background-image: url('images/pattern-background-desktop.svg');
+  background-repeat: repeat-x;
+  font-family: 'Red Hat Display';
+  font-size: 16px;
+}
+
+.card {
+  flex: 0 0 375px;
+  background-color: var(--color-white);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.card-header-image {
+  display: block;
+  width: 100%;
+}
+
+.summary-section {
+  display: flex;
+  flex-direction: column;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--color-blue-950);
+}
+
+.subtitle {
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: var(--color-gray-600);
+  line-height: 1.4;
+}
+
+.plan-section {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-blue-50);
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border-radius: 0.5rem;
+}
+
+.music-icon {
+  width: 16%;
+  margin-right: 1rem;
+}
+
+.selected-plan {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.35rem;
+  font-weight: 900;
+}
+
+.plan-name {
+  font-size: 0.95rem;
+  font-weight: 900;
+  color: var(--color-blue-950);
+}
+
+.plan-price {
+  font-size: 0.85rem;
+  color: var(--color-gray-600);
+}
+
+.change-btn {
+  margin-left: auto;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--color-blue-700);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.final-btn-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.pay-btn {
+  background-color: var(--color-blue-700);
+  padding: 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-white);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  padding: 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-gray-600);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
